@@ -1,4 +1,4 @@
 # [HangManReact - Game Design Document](Home) 
 
 * ## [Historia](Historia)
-* ## [Concepto del juego](concepto)
+* ## [Concepto del juego](Concepto)
