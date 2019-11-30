@@ -1,4 +1,4 @@
-Los origines del juego del ahorcado son desconocidos, se tienen varias versiones acerca de su origen según información encontrada en varios libros. 
+Los origines del juego del ahorcado son desconocidos, se tienen varias versiones acerca de su origen según información encontrada en algunos libros. 
 
 En el libro Juegos tradicionales (Alice BerthaBomme, 1984), se menciona el juego con el nombre "Aves, Bestias y Peces".  
 > _Las reglas eran simples: un jugador anota la primera y última letra de una palabra de un animal, y el otro jugador adivina las letras en el medio._
