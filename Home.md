@@ -1,2 +1,1 @@
-HangManReact   Game Design Document
-Welcome to the HangManReact wiki!
+Welcome to the HangManReact Game Design Document
