@@ -1,4 +1,4 @@
-Mecánicas del Juego
+**Mecánicas del Juego**
 
 * Si el jugador entra en el juego,  se muestra la pantalla inicial con indicaciones de como se juega.
 * Si el jugador inicia el juego, se escoge una palabra aleatoriamente y se muestra el numero de letras que tiene representadas por caracteres tipo guion bajo.
@@ -9,13 +9,13 @@ Mecánicas del Juego
 * Si el jugador agoto todos los intentos y no ha adivinado la palabra, tendrá la opción de escribir la palabra e intentar adivinarla, en este caso no sumara puntos.
 * Luego de adivinar una palabra se generara una vista que muestra el puntaje obtenido, la palabra descifrada y las opciones para finalizar el juego o volver a jugar una partida incrementando la complejidad de la palabra secreta.
 
-Mecánicas del jugador
+**Mecánicas del jugador**
 
 Acciones:
 Interacción con el mouse -  mover cursor, click derecho (botones con el abecedario en pantalla)
 Interacción con el teclado - teclas alfa numéricas (campo de texto)
 
-Mecánicas de la maquina
+**Mecánicas de la maquina**
 
 Objetos interactivos:
 * animación del personaje (voodoo doll), se ensambla por partes, una a la vez con cada acierto de letra.
