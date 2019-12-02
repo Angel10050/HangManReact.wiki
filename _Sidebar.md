@@ -2,3 +2,4 @@
 
 * ## [Historia](Historia)
 * ## [Concepto del juego](Concepto)
+* ## [Genero](Genero)
