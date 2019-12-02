@@ -5,7 +5,7 @@
 * El numero de intentos para ingresar letras es igual al numero de letras que contiene la palabra elegida aleatoriamente.
 * Si el jugador adivina la palabra antes de agotar el numero de intentos, deberá escribirla y se sumara puntos de acuerdo al numero de intentos restantes.
 * Si el jugador agoto todos los intentos y no ha adivinado la palabra, tendrá la opción de escribir la palabra e intentar adivinarla, en este caso no sumara puntos.
-
+* Luego de adivinar una palabra se generara una vista que muestra el puntaje obtenido, la palabra descifrada y las opciones para finalizar el juego o volver a jugar una partida incrementando la complejidad de la palabra secreta.
 
 
 
