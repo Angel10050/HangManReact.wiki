@@ -5,7 +5,9 @@ ReactJS
 # Backend
 NodeJS
 
-# DataBase  (para almacenar datos del jugador y puntajes)
+# DataBase  
+(para almacenar datos del jugador y puntajes)
+
 MongoDB
 
 
