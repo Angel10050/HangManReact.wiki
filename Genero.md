@@ -1,0 +1,1 @@
+HangManRact es un juego de tipo puzzle, también conocidos como juegos de lógica, en este caso se requiere la agilidad mental del jugador para adivinar una palabra en el menor numero de intentos posible.
