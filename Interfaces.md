@@ -1,14 +1,14 @@
-# Interfaz grafica de usuario GUI
+**Interfaz grafica de usuario GUI**
 
 React DOM
 
-# Dispositivos de entrada:
+**Dispositivos de entrada:**
 
 **PC:**
 **Mouse** - desplazamiento del cursor y click derecho.
 **Teclado** - teclas alfanuméricas
 
-# Audio:
+**Audio:**
 
 **Musicalización:**  Musica no diegética, genero "sin definir", instrumentación electronica downtempo.  
 
