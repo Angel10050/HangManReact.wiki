@@ -1,7 +1,7 @@
 # Frontend
-Javascript
-HTML
-CSS
+Javascript.
+HTML.
+CSS.
 Framework - ReactJS
 
 # Backend
