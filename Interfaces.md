@@ -5,7 +5,7 @@ React DOM
 # Dispositivos de entrada:
 
 **PC:**
-**Mouse** - desplazamiento del cursor y click derecho
+**Mouse** - desplazamiento del cursor y click derecho.
 **Teclado** - teclas alfanuméricas
 
 # Audio:
