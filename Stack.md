@@ -1,6 +1,8 @@
 # Frontend
-ReactJS
-
+Javascript
+HTML
+CSS
+Framework - ReactJS
 
 # Backend
 NodeJS
